@@ -4,9 +4,9 @@ In this first meeting...
 | Integrantes  | ¿Qué tienes planeado para esta semana?            |
 |---------|--------------------------------------------------|
 | **David Alejandro Gutiérrez Leal** |                                                |
-| **Mariamny del Valle Ramírez Telles **  |                                                 |
-| **Ginna Alejandra Valencia Macuacé  ** |       |
-| **Isabel Acevedo Acosta ** |    |
+| **Mariamny del Valle Ramírez Telles**  |                                                 |
+| **Ginna Alejandra Valencia Macuacé** |       |
+| **Isabel Acevedo Acosta** |    |
 | **Juan Esteban Orrego Gomez** |  |
 
 
