@@ -7,14 +7,7 @@ Su propósito es ofrecer **transparencia a los candidatos** y **retroalimentaci�
 
 ## Contenidos principales
 
-- **Entregas**  
-  Avances y entregables clave del proyecto.  
-  👉 [Ir a Entregas](link)
+- [📦 Entregables]()
+- [🔄 Retrospectivas]()
+- [🗓️ Weeklies]()
 
-- **Weeklies**  
-  Seguimiento semanal del progreso del equipo y puntos relevantes.  
-  👉 [Ir a Weeklies](link)
-
-- **Retrospectivas**  
-  Reflexiones sobre el trabajo realizado, aprendizajes y oportunidades de mejora.  
-  👉 [Ir a Retrospectivas](link)
