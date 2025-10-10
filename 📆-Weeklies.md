@@ -33,8 +33,19 @@ Durante esta reunión se analizaron los diagramas de clases y de componentes par
 | **Isabel Acevedo Acosta**         |  |                                                |                                                       |
 | **Juan Esteban Orrego Gomez**       |            |   |
 
-## Weekly 4:  24/09/2025
-aaa
+## Weekly 4:  3/10/2025
+Durante esta weekly se presentó una versión inicial del proyecto, en la cual se importaron las tecnologías sugeridas como plantilla base para comenzar la estructuración del desarrollo. Esto permitió probar la integración de las herramientas seleccionadas y establecer una base técnica inicial sobre la cual continuar el trabajo en las siguientes iteraciones. 
+
+| Integrantes                            | ¿Qué trabajo completaste la semana pasada?                                                                                               | ¿Enfrentas algún problema o inconveniente?                                                                                       | ¿Qué tienes planeado para esta semana?                                                                                                                      |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**          |                                                                                   |                                                                    |                                                                               |
+| **Mariamny del Valle Ramírez Telles**       |                                               |                                                                                                                     |                                                     |
+| **Ginna Alejandra Valencia Macuacé** |                                                         |                                                                   |                                                                                                   |
+| **Isabel Acevedo Acosta**         |  |                                                |                                                       |
+| **Juan Esteban Orrego Gomez**       |            |   |
+
+## Weekly 5:  
+
 
 | Integrantes                            | ¿Qué trabajo completaste la semana pasada?                                                                                               | ¿Enfrentas algún problema o inconveniente?                                                                                       | ¿Qué tienes planeado para esta semana?                                                                                                                      |
 |------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
