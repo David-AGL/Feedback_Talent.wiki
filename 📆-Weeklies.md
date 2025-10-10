@@ -21,7 +21,7 @@ Durante esta reunión con Juan Camilo, nuestro Product Owner, se aclararon varia
 | **Isabel Acevedo Acosta**         |  |                                                |                                                       |
 | **Juan Esteban Orrego Gomez**       |            |   | 
 
-## Weekly :  24/09/2025
+## Weekly 3:  24/09/2025
 Durante esta reunión se analizaron los diagramas de clases y de componentes para realizar los ajustes necesarios según las observaciones del equipo. También se completó el cono de incertidumbre. Además, se llevó a cabo una primera revisión del diagrama entidad-relación y se asignaron los roles que cada integrante asumirá durante la etapa de desarrollo.
 
 
@@ -31,4 +31,16 @@ Durante esta reunión se analizaron los diagramas de clases y de componentes par
 | **Mariamny del Valle Ramírez Telles**       |                                               |                                                                                                                     |                                                     |
 | **Ginna Alejandra Valencia Macuacé** |                                                         |                                                                   |                                                                                                   |
 | **Isabel Acevedo Acosta**         |  |                                                |                                                       |
-| **Juan Esteban Orrego Gomez**       |            |   | 
+| **Juan Esteban Orrego Gomez**       |            |   |
+
+## Weekly 4:  24/09/2025
+aaa
+
+| Integrantes                            | ¿Qué trabajo completaste la semana pasada?                                                                                               | ¿Enfrentas algún problema o inconveniente?                                                                                       | ¿Qué tienes planeado para esta semana?                                                                                                                      |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**          |                                                                                   |                                                                    |                                                                               |
+| **Mariamny del Valle Ramírez Telles**       |                                               |                                                                                                                     |                                                     |
+| **Ginna Alejandra Valencia Macuacé** |                                                         |                                                                   |                                                                                                   |
+| **Isabel Acevedo Acosta**         |  |                                                |                                                       |
+| **Juan Esteban Orrego Gomez**       |            |   |
+ 
