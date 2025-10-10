@@ -1,5 +1,5 @@
-## Weekly :11/09/2025
-In this first meeting monitor...
+## Weekly 1: 11/09/2025
+Durante esta primera reunión con el monitor de la asignatura, se revisaron los puntos correspondientes a esta segunda entrega y se aclararon dudas sobre la misma. Además, el monitor sugirió diversas tecnologías y herramientas que podrían emplearse para el desarrollo del proyecto, orientando a nuestro equipo sobre cuáles serían las más adecuadas según el reto elegido.
 
 | Integrantes  | ¿Qué tienes planeado para esta semana?            |
 |---------|--------------------------------------------------|
