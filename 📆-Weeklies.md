@@ -1,4 +1,4 @@
-## Weekly 1: 2025
+## Weekly :11/09/2025
 In this first meeting...
 
 | Integrantes  | ¿Qué tienes planeado para esta semana?            |
