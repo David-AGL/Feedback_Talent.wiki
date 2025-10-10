@@ -1,5 +1,5 @@
 ## Weekly :11/09/2025
-In this first meeting...
+In this first meeting monitor...
 
 | Integrantes  | ¿Qué tienes planeado para esta semana?            |
 |---------|--------------------------------------------------|
