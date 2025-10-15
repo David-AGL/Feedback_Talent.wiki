@@ -72,3 +72,4 @@ Durante esta semana se llevó a cabo una reunión con Juan Camilo, nuestro Produ
 | **Isabel Acevedo Acosta**         |  |                                                |                                                       |
 | **Juan Esteban Orrego Gomez**       |            |   |
  
+![Imagen de WhatsApp 2025-10-12 a las 16 17 53_786c4b67](https://github.com/user-attachments/assets/66dbd999-b63c-412f-8089-e7cd9c3308b8)
