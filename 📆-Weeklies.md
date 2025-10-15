@@ -4,7 +4,7 @@ Durante esta primera reunión con el monitor de la asignatura, se revisaron los 
 | Integrantes  | ¿Qué tienes planeado para esta semana?            |
 |---------|--------------------------------------------------|
 | **David Alejandro Gutiérrez Leal** | Esta semana planeo investigar las tecnologías que el monitor nos recomendó para determinar cuáles se ajustan mejor al proyecto. Además, empezaré a trabajar en una versión inicial del diagrama de clases y de componentes.                                              |
-| **Mariamny del Valle Ramírez Telles**  |                                                
+| **Mariamny del Valle Ramírez Telles**  | Con base a la reunión con el monitor, consulté un poco más acerca de las tecnologías que nos había recomendado, para ver como aplicarlas correctamente a nuestro trabajo. Por otra parte, también estaba analizando qué bases de datos podemos usar, cuál nos podría funcionar mejor para nuestro trabajo. Una SQL o NoSQL                                             
 | **Ginna Alejandra Valencia Macuacé** |       |
 | **Isabel Acevedo Acosta** |    |
 | **Juan Esteban Orrego Gomez** |  |
