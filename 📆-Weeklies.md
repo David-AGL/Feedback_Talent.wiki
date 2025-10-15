@@ -9,6 +9,7 @@ Durante esta primera reunión con el monitor de la asignatura, se revisaron los 
 | **Isabel Acevedo Acosta** |    |
 | **Juan Esteban Orrego Gomez** |  |
 
+![Imagen de WhatsApp 2025-09-11 a las 10 31 50_8e0d9797](https://github.com/user-attachments/assets/08914870-0641-43a8-a173-9a6350244f59)
 
 ## Weekly 2: 17/09/2025
 Durante esta reunión con Juan Camilo, nuestro Product Owner, se aclararon varias dudas sobre el proyecto, como la meta principal que se busca alcanzar y los objetivos del desarrollo, además de las tecnologías que mejor se adaptan a las ideas del equipo y los estándares para mantener un código limpio y organizado. Gracias a esto, logramos definir con mayor claridad la dirección técnica del proyecto y recibimos recomendaciones sobre cómo dividir el trabajo de manera eficiente.
