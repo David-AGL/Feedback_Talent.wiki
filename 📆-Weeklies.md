@@ -22,6 +22,8 @@ Durante esta reunión con Juan Camilo, nuestro Product Owner, se aclararon varia
 | **Isabel Acevedo Acosta**         |  |                                                |                                                       |
 | **Juan Esteban Orrego Gomez**       |            |   | 
 
+![Imagen de WhatsApp 2025-10-10 a las 11 54 38_426c3b2a](https://github.com/user-attachments/assets/a921cd93-71d9-4f89-a546-d83b2c780cf7)
+
 ## Weekly 3:  24/09/2025
 Durante esta reunión se analizaron los diagramas de clases y de componentes para realizar los ajustes necesarios según las observaciones del equipo. También se completó el cono de incertidumbre. Además, se llevó a cabo una primera revisión del diagrama entidad-relación y se asignaron los roles que cada integrante asumirá durante la etapa de desarrollo.
 
