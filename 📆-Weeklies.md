@@ -44,8 +44,8 @@ Durante esta weekly se presentó una versión inicial del proyecto, en la cual s
 | **Isabel Acevedo Acosta**         |  |                                                |                                                       |
 | **Juan Esteban Orrego Gomez**       |            |   |
 
-## Weekly 5:  
-
+## Weekly 5: 10/10/2025 
+Durante esta semana se avanzó significativamente en el desarrollo del proyecto, dejando completamente implementadas las funciones de autenticación de usuario, así como las funcionalidades relacionadas con el módulo de feedback. Además, se finalizó el dashboard de las empresas, permitiendo que las marcas empleadoras puedan visualizar su perfil de manera funcional y acceder a la información relevante dentro de la plataforma.
 
 | Integrantes                            | ¿Qué trabajo completaste la semana pasada?                                                                                               | ¿Enfrentas algún problema o inconveniente?                                                                                       | ¿Qué tienes planeado para esta semana?                                                                                                                      |
 |------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
