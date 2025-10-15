@@ -38,6 +38,7 @@ Durante esta reunión se analizaron los diagramas de clases y de componentes par
 
 ![Imagen de WhatsApp 2025-09-24 a las 16 14 35_5c7363f6](https://github.com/user-attachments/assets/eb9a33e7-4615-46f6-bd8c-84969c8dbc40)
 
+![Imagen de WhatsApp 2025-10-15 a las 00 11 20_857ca2f5](https://github.com/user-attachments/assets/308422ed-d267-4c5b-8d84-57e2f2943f02)
 
 ## Weekly 4:  3/10/2025
 Durante esta weekly se presentó una versión inicial del proyecto, en la cual se importaron las tecnologías sugeridas como plantilla base para comenzar la estructuración del desarrollo. Esto permitió probar la integración de las herramientas seleccionadas y establecer una base técnica inicial sobre la cual continuar el trabajo en las siguientes iteraciones. 
