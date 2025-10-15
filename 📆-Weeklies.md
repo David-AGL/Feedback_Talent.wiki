@@ -4,7 +4,7 @@ Durante esta primera reunión con el monitor de la asignatura, se revisaron los 
 | Integrantes  | ¿Qué tienes planeado para esta semana?            |
 |---------|--------------------------------------------------|
 | **David Alejandro Gutiérrez Leal** | Esta semana planeo investigar las tecnologías que el monitor nos recomendó para determinar cuáles se ajustan mejor al proyecto. Además, empezaré a trabajar en una versión inicial del diagrama de clases y de componentes.                                              |
-| **Mariamny del Valle Ramírez Telles**  |                                                 |
+| **Mariamny del Valle Ramírez Telles**  |   dfgdhfjgkhljljkhjghfgdfhfjgkhjlkhjghfgdfsdhfjgkhljkhjghfgdfhfgjhkjghfjghkjghfgdfjgkhljhgjfhjdhsfgchvjbhkljghfjgdhfjgkhlgjhfjg                                              |
 | **Ginna Alejandra Valencia Macuacé** |       |
 | **Isabel Acevedo Acosta** |    |
 | **Juan Esteban Orrego Gomez** |  |
