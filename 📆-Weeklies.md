@@ -33,6 +33,9 @@ Durante esta reunión se analizaron los diagramas de clases y de componentes par
 | **Isabel Acevedo Acosta**         |  |                                                |                                                       |
 | **Juan Esteban Orrego Gomez**       |            |   |
 
+![Imagen de WhatsApp 2025-09-24 a las 16 14 35_5c7363f6](https://github.com/user-attachments/assets/eb9a33e7-4615-46f6-bd8c-84969c8dbc40)
+
+
 ## Weekly 4:  3/10/2025
 Durante esta weekly se presentó una versión inicial del proyecto, en la cual se importaron las tecnologías sugeridas como plantilla base para comenzar la estructuración del desarrollo. Esto permitió probar la integración de las herramientas seleccionadas y establecer una base técnica inicial sobre la cual continuar el trabajo en las siguientes iteraciones. 
 
