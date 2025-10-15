@@ -54,4 +54,15 @@ Durante esta semana se avanzó significativamente en el desarrollo del proyecto,
 | **Ginna Alejandra Valencia Macuacé** |                                                         |                                                                   |                                                                                                   |
 | **Isabel Acevedo Acosta**         |  |                                                |                                                       |
 | **Juan Esteban Orrego Gomez**       |            |   |
+
+## Weekly 6: 12/10/2025 
+Durante esta semana se llevó a cabo una reunión con Juan Camilo, nuestro Product Owner, en la cual se presentó la solución desarrollada y se explicó el proceso de implementación. Durante la sesión, se recibieron observaciones y recomendaciones orientadas a mejorar la usabilidad y la estructura del proyecto, las cuales serán consideradas en las siguientes iteraciones de desarrollo.
+
+| Integrantes                            | ¿Qué trabajo completaste la semana pasada?                                                                                               | ¿Enfrentas algún problema o inconveniente?                                                                                       | ¿Qué tienes planeado para esta semana?                                                                                                                      |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**          |                                                                                   |                                                                    |                                                                               |
+| **Mariamny del Valle Ramírez Telles**       |                                               |                                                                                                                     |                                                     |
+| **Ginna Alejandra Valencia Macuacé** |                                                         |                                                                   |                                                                                                   |
+| **Isabel Acevedo Acosta**         |  |                                                |                                                       |
+| **Juan Esteban Orrego Gomez**       |            |   |
  
