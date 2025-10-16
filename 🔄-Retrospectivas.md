@@ -1,4 +1,4 @@
-### Técnica utilizada en la retrospectiva
+### Técnica utilizada en la retrospectiva:
 
 Para la realización de la retrospectiva del Sprint se aplicó la técnica **Keep, Start, Stop**, la cual permite reflexionar de manera estructurada sobre el trabajo en equipo. En esta dinámica, los integrantes del grupo identificaron qué prácticas deben **continuar** porque aportaron valor, qué aspectos deben **empezar** a implementarse para mejorar los procesos, y qué actividades deben **detenerse** por generar obstáculos o poca eficiencia. 
 
