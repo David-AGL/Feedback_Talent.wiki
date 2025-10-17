@@ -20,16 +20,7 @@ Durante esta reunión con Juan Camilo, nuestro Product Owner, se aclararon varia
 | **Mariamny del Valle Ramírez Telles**       |   La semana pasada, al consultar bien las tecnologías y base de datos, ya tenía más o menos de cuál se puede usar, una NoSQL nos funcionaría bastante bien para nuestro proyecto.                                            | Como tal no tuve un inconveniente, de pronto lo único que puedo decir es que, consultábamos las tecnologías y las herramientas a utilizar, pero no tenía muy claro de qué forma íbamos a implementar todo... No teníamos una idea clara para organizar bien la estructura para levantar nuestro trabajo.                                                                                                                   | Para esta semana seguiré consultando cuál base de datos de NoSQL en específica usar, ya que teníamos pensado implementar Mongo, pero quería ver si de prondo había otra más robusta, o si no, por mayor facilidad y practicidad, nos inclinaríamos a esta. Por otra parte, también me encargaré de organizar una reunión con Juan Camilo, para que nos pueda dar mas sugerencias y un camino a seguir para el desarrollo de este proyecto.                                                | 
 | **Ginna Alejandra Valencia Macuacé** |                                                         |                                                                   |                                                                                                   |
 | **Isabel Acevedo Acosta**         |  |                                                |                                                       |
-| **Juan Esteban Orrego Gomez**       |      Avancé en la definición de la arquitectura general del sistema, identificando los módulos que compondrán la aplicación y sus interacciones. Además, revisé las posibles integraciones entre el backend y la base de datos.      |  El principal reto ha sido establecer una comunicación clara entre los componentes y definir un esquema que permita escalar el proyecto de forma ordenada. | <html>
-<body>
-<!--StartFragment-->
-Esta semana planeo formalizar el diseño arquitectónico y documentar cómo se conectarán los servicios del backend con la base de datos. También colaboraré con David en la revisión de los diagramas técnicos.
---
-
-
-<!--EndFragment-->
-</body>
-</html>
+| **Juan Esteban Orrego Gomez**       |      Avancé en la definición de la arquitectura general del sistema, identificando los módulos que compondrán la aplicación y sus interacciones. Además, revisé las posibles integraciones entre el backend y la base de datos.      |  El principal reto ha sido establecer una comunicación clara entre los componentes y definir un esquema que permita escalar el proyecto de forma ordenada. | Esta semana planeo formalizar el diseño arquitectónico y documentar cómo se conectarán los servicios del backend con la base de datos. También colaboraré con David en la revisión de los diagramas técnicos.
 
 ![Imagen de WhatsApp 2025-10-10 a las 11 54 38_426c3b2a](https://github.com/user-attachments/assets/a921cd93-71d9-4f89-a546-d83b2c780cf7)
 
