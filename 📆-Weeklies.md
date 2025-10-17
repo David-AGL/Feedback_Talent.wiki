@@ -52,11 +52,6 @@ Durante esta weekly se presentó una versión inicial del proyecto, en la cual s
 | **Juan Esteban Orrego Gomez**       |    La semana pasada comencé a preparar la estructura base del backend, revisando cómo conectar los controladores con la base de datos y asegurando la correcta organización del código.        | No tuve inconvenientes.  |Esta semana planeo implementar los primeros endpoints del backend y continuar con la integración general del sistema.
 
 
-
-<!--EndFragment-->
-</body>
-</html>
-
 ## Weekly 5: 10/10/2025 
 Durante esta semana se avanzó significativamente en el desarrollo del proyecto, dejando completamente implementadas las funciones de autenticación de usuario, así como las funcionalidades relacionadas con el módulo de feedback. Además, se finalizó el dashboard de las empresas, permitiendo que las marcas empleadoras puedan visualizar su perfil de manera funcional y acceder a la información relevante dentro de la plataforma.
 
