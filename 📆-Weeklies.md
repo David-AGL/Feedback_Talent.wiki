@@ -5,9 +5,9 @@ Durante esta primera reunión con el monitor de la asignatura, se revisaron los 
 |---------|--------------------------------------------------|
 | **David Alejandro Gutiérrez Leal** | Esta semana planeo investigar las tecnologías que el monitor nos recomendó para determinar cuáles se ajustan mejor al proyecto. Además, empezaré a trabajar en una versión inicial del diagrama de clases y de componentes.                                              |
 | **Mariamny del Valle Ramírez Telles**  | Con base a la reunión con el monitor, consulté un poco más acerca de las tecnologías que nos había recomendado, para ver cómo aplicarlas correctamente a nuestro trabajo. Por otra parte, también estaba analizando qué bases de datos podemos usar, cuál nos podría funcionar mejor para nuestro trabajo, una SQL o NoSQL.                                             
-| **Ginna Alejandra Valencia Macuacé** |       |
-| **Isabel Acevedo Acosta** |    |
-| **Juan Esteban Orrego Gomez** |  |
+| **Ginna Alejandra Valencia Macuacé** |   Esta semana me enfocaré en definir la estructura visual de la aplicación, buscando referencias de diseño y componentes de interfaz que se ajusten a la propuesta. Además, colaboraré en la identificación de los principales casos de uso y su relación con la experiencia del usuario.    |
+| **Isabel Acevedo Acosta** |  Me centraré en la parte de frontend, apoyando el diseño de las pantallas principales y la organización de los componentes visuales. También investigaré frameworks o librerías que faciliten la construcción de una interfaz moderna y responsiva.  |
+| **Juan Esteban Orrego Gomez** | Planeo trabajar en la arquitectura general del sistema, estableciendo cómo se comunicarán los diferentes módulos. Además, revisaré las opciones de integración entre el backend y la base de datos según las herramientas recomendadas. |
 
 ![Imagen de WhatsApp 2025-09-11 a las 10 31 50_8e0d9797](https://github.com/user-attachments/assets/08914870-0641-43a8-a173-9a6350244f59)
 
