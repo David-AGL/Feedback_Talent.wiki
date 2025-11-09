@@ -102,3 +102,17 @@ Durante esta semana nos reunimos con nuestro Product Owner, Juan Camilo, para pr
 
 <img width="1273" height="621" alt="image" src="https://github.com/user-attachments/assets/f5d8178f-106b-4a2b-ba26-7d10072c9bcc" />
 
+## Weekly 9: 05/11/2025 
+Durante esta reunión semanal realizamos una revisión general de los avances obtenidos hasta el momento, evaluando el progreso de la entrega en curso y discutiendo en equipo las estrategias y pasos necesarios para realizar el despliegue del proyecto de manera adecuada.
+
+| Integrantes                            | ¿Qué trabajo completaste la semana pasada?                                                                                               | ¿Enfrentas algún problema o inconveniente?                                                                                       | ¿Qué tienes planeado para esta semana?                                                                                                                      |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**          |   La semana pasada seguí una de las recomendaciones de Magneto y realicé cambios en la paleta de colores del aplicativo web para lograr una apariencia más uniforme y coherente.                                                          |No tuve ninguna dificultad durante la semana.|    La próxima semana planeo colaborar con el despliegue y la implementación de técnicas SEO.                                                                       |
+| **Mariamny del Valle Ramírez Telles**       |                                            |                                                                                                             |                                                   |
+| **Ginna Alejandra Valencia Macuacé** |                                                     |                                                              |                                                                                               |
+| **Isabel Acevedo Acosta**         |  |                                             |                                                   |
+| **Juan Esteban Orrego Gomez**       |         |  |
+
+![Imagen de WhatsApp 2025-11-05 a las 16 04 05_f8f62602](https://github.com/user-attachments/assets/0c3a7e8d-0a3d-4ee5-994b-b158f5c17811)
+
+
