@@ -76,7 +76,20 @@ Durante esta semana se llevó a cabo una reunión con Juan Camilo, nuestro Produ
  
 ![Imagen de WhatsApp 2025-10-12 a las 16 17 53_786c4b67](https://github.com/user-attachments/assets/66dbd999-b63c-412f-8089-e7cd9c3308b8)
 
-## Weekly 7: 30/10/2025 
+## Weekly 7: 23/10/2025 
+Durante esta reunión semanal realizamos el poker planning para estimar la complejidad de los requisitos pendientes y revisar el estado actual de la tercera entrega. Además, discutimos los avances individuales y próximos pasos del equipo, asegurando una mejor organización del trabajo para el siguiente sprint.
+
+| Integrantes                            | ¿Qué trabajo completaste la semana pasada?                                                                                               | ¿Enfrentas algún problema o inconveniente?                                                                                       | ¿Qué tienes planeado para esta semana?                                                                                                                      |
+|------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **David Alejandro Gutiérrez Leal**          |   La semana pasada hice un ajuste al perfil de empresas, ya que los datos no se recuperaban correctamente al intentar ingresar nuevamente a este                                                                               |     No tuve ningún inconveniente                                                             |    La próxima semana planeo investigar un poco sobre las estrategias de SEO, GEO y AEO.                                                                        |
+| **Mariamny del Valle Ramírez Telles**       |                                            |                                                                                                             |                                                   |
+| **Ginna Alejandra Valencia Macuacé** |                                                     |                                                              |                                                                                               |
+| **Isabel Acevedo Acosta**         |  |                                             |                                                   |
+| **Juan Esteban Orrego Gomez**       |         |  |
+
+![Imagen de WhatsApp 2025-11-05 a las 16 07 02_32c7af01](https://github.com/user-attachments/assets/3475e332-7dac-4ed8-b9d3-d607514e5855)
+
+## Weekly 8: 30/10/2025 
 Durante esta semana nos reunimos con nuestro Product Owner, Juan Camilo, para presentarle las tareas y objetivos que planeamos desarrollar durante el sprint. Durante la reunión, recibimos indicaciones sobre el proceso de despliegue del aplicativo web y se nos compartieron fuentes de consulta relacionadas con técnicas SEO, las cuales servirán de apoyo para mejorar la visibilidad y posicionamiento del proyecto.
 
 | Integrantes                            | ¿Qué trabajo completaste la semana pasada?                                                                                               | ¿Enfrentas algún problema o inconveniente?                                                                                       | ¿Qué tienes planeado para esta semana?                                                                                                                      |
