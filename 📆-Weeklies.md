@@ -85,7 +85,7 @@ Durante esta reunión semanal realizamos el poker planning para estimar la compl
 | **Mariamny del Valle Ramírez Telles**       |                                            |                                                                                                             |                                                   |
 | **Ginna Alejandra Valencia Macuacé** |                                                     |                                                              |                                                                                               |
 | **Isabel Acevedo Acosta**         |  |                                             |                                                   |
-| **Juan Esteban Orrego Gomez**       |         |  |
+| **Juan Esteban Orrego Gomez**       | La semana pasada hice un pequeño ajuste al dashboard discutimos los pasos a seguir        | No hubo inconvenientes | La proxima semana tengo planeado implementar unos cambios a dashboard
 
 ![Imagen de WhatsApp 2025-11-05 a las 16 07 02_32c7af01](https://github.com/user-attachments/assets/3475e332-7dac-4ed8-b9d3-d607514e5855)
 
@@ -98,7 +98,7 @@ Durante esta semana nos reunimos con nuestro Product Owner, Juan Camilo, para pr
 | **Mariamny del Valle Ramírez Telles**       | La semana pasada estuve trabajando un poco en la gestión de perfiles, estuve haciendo una estructura base para esta página. Por otra parte, también estuve viendo un poco los requerimientos de la 3˚ Entrega, tanto los puntos teóricos como los funcionales para nuestro proyecto, anotando aquellos puntos importantes y algunas preguntas, para posteriormente hacérselas al Product Owner                                             | En esta semana no tuve muchas dificultades, por los momentos, todo estuvo bien                                                                                                                  |Para esta semana, teniendo en consideración aquellas sugerencias y recomendaciones que nos dio Juan Camilo en la reunión, lo que voy a hacer es documentarme un poco más acerca del SEO (este fue uno de los principales que nos recomendó) y el despliegue, para tener un mayor conocimientos sobre cómo hacerlo, y también cómo lograr que el proyecto sea uno de los primeros en salir en los buscadores.                                                      |
 | **Ginna Alejandra Valencia Macuacé** |                                                     |                                                              |                                                                                               |
 | **Isabel Acevedo Acosta**         |  |                                             |                                                   |
-| **Juan Esteban Orrego Gomez**       |         |  |
+| **Juan Esteban Orrego Gomez**       | Esta semana implemente la funcionalidad de exportar los archivos como tabla a excel        | No hubo problema | Ver que queda por desarrollar para hacerlo
 
 <img width="1273" height="621" alt="image" src="https://github.com/user-attachments/assets/f5d8178f-106b-4a2b-ba26-7d10072c9bcc" />
 
@@ -111,7 +111,7 @@ Durante esta reunión semanal realizamos una revisión general de los avances ob
 | **Mariamny del Valle Ramírez Telles**       |                                            |                                                                                                             |                                                   |
 | **Ginna Alejandra Valencia Macuacé** |                                                     |                                                              |                                                                                               |
 | **Isabel Acevedo Acosta**         |  |                                             |                                                   |
-| **Juan Esteban Orrego Gomez**       |         |  |
+| **Juan Esteban Orrego Gomez**       | La semana pasada le hice unos ajustes extra a la funcionalidad de excel        | No hubo inconveniente | consultar sobre tecnicas de CEO GEO y AEO.
 
 ![Imagen de WhatsApp 2025-11-05 a las 16 04 05_f8f62602](https://github.com/user-attachments/assets/0c3a7e8d-0a3d-4ee5-994b-b158f5c17811)
 
