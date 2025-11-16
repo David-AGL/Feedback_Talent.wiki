@@ -51,3 +51,21 @@ Esta técnica facilitó una conversación abierta, promovió la mejora continua 
 * Planificar mejor la distribución del trabajo semanal, evitando concentrar tareas en los últimos días.
 
 * Implementar revisiones de usabilidad y funcionamiento antes de cada entrega para asegurar calidad constante.
+
+## Retrospectiva Sprint 4:
+
+| KEEP | START | STOP |
+|---|---|---|
+| Debemos mantener la colaboración entre los integrantes del equipo y la comunicación con el Product Owner para asegurar que el desarrollo continúe alineado con los requerimientos del proyecto. También es importante mantener la disposición y el compromiso individual para cumplir con las tareas asignadas.|Deberíamos comenzar a realizar una distribución más clara y equilibrada de las tareas, verificando la carga de trabajo de cada integrante. También es clave implementar checkpoints a mitad de semana para monitorear el avance y redistribuir tareas si es necesario. Además, conviene utilizar una herramienta formal de gestión como un tablero Kanban para visualizar el progreso del sprint. | Deberíamos dejar de asignar tareas sin considerar la capacidad real de los integrantes, ya que esto generó retrasos. También debemos evitar aceptar demasiados objetivos sin evaluar el tiempo disponible y dejar de postergar la redistribución del trabajo cuando surgen dificultades. Finalmente, debemos dejar de trabajar sin una priorización clara, lo que provocó que tareas importantes quedaran pendientes. |
+
+### Acciones de mejora 
+
+* Reestructurar la forma de asignar tareas, asegurando equidad y claridad en la carga de trabajo.
+
+* Implementar checkpoints de avance a mitad de semana para detectar atrasos oportunamente.
+
+* Establecer prioridades dentro del sprint para evitar incumplimientos de tareas críticas.
+
+* Utilizar formalmente un tablero de control de tareas para monitorear el avance del equipo.
+
+* Evitar sobreplanificar y ajustar los objetivos del sprint a la capacidad real del equipo.
