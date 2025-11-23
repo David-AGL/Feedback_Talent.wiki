@@ -8,6 +8,5 @@ Su propósito es ofrecer **transparencia a los candidatos** y **retroalimentaci�
 ## Contenidos principales
 
 - [📦 Entregables](https://github.com/David-AGL/Feedback_Talent/wiki/%F0%9F%93%A6-Entregables)
-- [🔄 Retrospectivas](https://github.com/David-AGL/Feedback_Talent/wiki/%F0%9F%94%84-Retrospectivas)
-- [🗓️ Weeklies](https://github.com/David-AGL/Feedback_Talent/wiki/%F0%9F%93%86-Weeklies)
+
 
